@@ -4,8 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Order Forms</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Order Forms</h1>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <!-- Logo content goes here -->
+                 <img src="lo.png">
+            </div>
+            <h1>Order/delivery Tracking</h1>
+            <h2>Trace Your Order</h2>
+            <h3>Personnel Information<hr></h3>
+            
+              
+            <form  class="contact">
+                <label for="name">Name<span class="required">*</span></label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email<span class="required">*</span></label>
+            <input type="email" id="email" name="email" required>
+  <label for="Contact number">Contact Number*</label>
+            <input type="tel" id="contact number" name="contact" required>
+            
+            <h2>Order Information <hr></h2><br><br>
+            <label for="order">Order ID<span class="required">*</span></label>
+            <input type="text" id="order" name="order" required>
+            <label for="Delivery">Delivery destination<span class="required">*</span></label>
+            <input type="text" id="delivery" name="delivery" required>
+               <label for="adress">Street adresse:<span class="required">*</span></label>
+              <input type="text" id="address" name="address" required>
+            <span class="required">*</span>
+           <div class="region">
+  <div class="inline-field">
+    <label for="city">City</label>
+    <input type="text" id="city">
+  </div>
+  <div class="inline-field">
+    <label for="state">State/region/province</label>
+    <input type="text" id="state">
+  </div>
+    <div class="inline-field">
+<label for="postal">code postal*</label>
+ <input type="text" id="postal" name="postal" required><br><br>
+  </div>
+  <div class="inline-field">
+  <label for="country">Country:</label>
+               <select name="country" id="country" required>
+                <option value="">Select Country</option>
+                <option value="USA">USA</option>
+                <option value="Canada">Canada</option>
+                <option value="UK">UK</option>
+                <option value="Australia">Australia</option>
+                 </select><br><br>
+  </div>
+ <label for="plannig">When did you place your order?<span class="required">*</span></label>
+            <input type="date"  id="planning" name="planning" required><br><br>
+      <div class="btn">   
+      <button  type="submit" onclick="Envoyer()">Envoyer</button>
+      </div> 
+      <p id="btn"></p>
+     
+ </form>
+        
+ </div>
+    
 </body>
 </html>
+<script>
+    function Envoyer() {
+        let edit=document.getElementById("name").value;
+        let para=document.getElementById("btn");
+        
+        if (edit==" " )
+        {
+         para.innerhtml ="veuillez saisir un texte"  
+        }
+    }
+
+</script>

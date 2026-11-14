@@ -1,0 +1,135 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: #22C7F2;
+    padding:20px;
+ max-width:700px; 
+}
+.header{
+    margin-bottom:8px;
+     margin-left:20px;
+      margin-top:8px;
+      margin-right:20px;
+      background-color: #fff;
+}
+.logo{
+    
+    align-items:center;
+background-color:#087BFF;
+padding:20px;
+
+}
+hr {
+  border: 0;
+  height: 3px;
+  background: #22C7F2
+}
+.logo img{
+    display:block;
+    width:50px;
+    height:50px;
+    margin:0 auto;
+    
+
+}
+.header h1,h2{
+    font-family: lato,sans-serif;
+    font-size:24px;
+    color:#22C7F2;
+    font-weight: 900px;
+    text-align:center;
+}
+.header h2{
+    padding:3px;
+     font-size:17px;
+       font-weight: 700px;
+     
+}
+.header h3{
+     font-family: Arial, sans-serif;
+    font-size:17px;
+    color:#22C7F2;
+    font-weight: 900px;
+    
+}
+.contact  h2{
+    
+  font-family: Arial, sans-serif;
+    font-size:17px;
+    color:#22C7F2;
+    font-weight: 900px;  
+     padding:3px;
+}
+.contact 
+{
+  display: grid;                         
+    grid-template-columns: max-content 1fr; 
+    align-items: center;
+    column-gap: 16px;
+    row-gap: 18px;
+    margin: 10px;
+    max-width: 600px;                       
+}
+.contact Label{
+    
+      margin: 0;                              
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 700;
+    color:#000080;
+}
+   
+
+
+
+
+
+.contact input
+.contat textarea {
+
+    
+    width: 100%;
+    padding: 12px;
+    margin-right: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.region {
+    grid-column: 1 / -1;      /* occupe toute la largeur de la grille .contact */
+    display: flex;
+    flex-wrap: wrap;          /* passe à la ligne sur petit écran */
+    gap: 24px;
+}
+
+.inline-field {
+    display: flex;
+    align-items: center;      /* libellé et champ alignés verticalement */
+    gap: 12px;
+    flex: 1 1 240px;          /* les deux groupes se partagent la ligne */
+}
+
+.inline-field input {
+    flex: 1;                  /* le champ prend l'espace restant */
+    min-width:0px;
+    
+}
+.btn{
+     display: flex; 
+    flex-direction:row;
+    padding: 12px 30px;
+    background-color: #3454a4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+       
+}
+.required{
+    color:red;
+    font-weight:700px;
+}
