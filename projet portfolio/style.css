@@ -1,0 +1,196 @@
+ *{box-sizing: border-box;
+ }
+.contenaire{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+
+
+}
+.body{
+   background: linear-gradient(
+  135deg,
+  #40335e,
+  #c907a2,
+  #26485f
+);
+min-height:100vh;
+color:white
+}
+.logo img{
+    height: 70px;
+
+}
+
+.navbar ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+    padding: 10px;
+    list-style: none;
+    margin:0;
+   
+
+}
+.navbar a{
+    text-decoration: none;
+     color:white;
+}
+.hero{
+    
+    
+    
+     display: flex;
+    flex-direction:row;
+    gap:50px;
+    justify-content:space-between;
+}
+.titre{
+margin:20px 30px;
+}
+
+.hero .titre h1{
+     font-family: "Playfair Display", serif;
+    font-size: 4rem;        
+    margin-bottom: 10px;
+    
+}
+
+.titre p{
+    
+     font-family:lato serif;
+    font-size:20px;
+}
+.carte img{
+  width: 550px;
+    height: 550px;
+    padding: 0;              /* supprime le cadre blanc */
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+    
+    
+
+boutton {
+  background-color:#c907a2;
+  border:3px solid #c907a2;
+  border-radius:10px;
+color:white;
+font-size:16px;
+
+ padding: 10px 20px;
+}
+
+    
+.cadre
+{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color:#F5F3FF ;
+    color:#40335e;
+       padding-right: 40px;
+    margin: 30px 30px 20px 0px;
+    
+    
+}
+.photo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap:30px;
+flex:1;
+
+    
+}
+.photo h2{
+
+ font-family: "Playfair Display", serif;
+    font-size: 18px;        
+    margin: 20px;
+}
+.photo p{
+
+ font-family: time 'Times New Roman', Times, serif;
+    font-size: 16px;        
+     margin: 0 0 20px 0;
+    line-height: 1.5;/*interligne*/
+}
+
+.group {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   /* 4 colonnes : 4 puis 3 icônes */
+    gap: 30px;
+
+}
+.competence {
+   flex: 1;
+    text-align: center;
+    background-color: #F5F3FF;
+    color: #40335e;
+
+    
+}
+    
+
+.competence h2 {
+    font-family: "Playfair Display", serif;
+margin-bottom: 25px;
+}
+    
+    
+
+.skill{
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.skill img {
+    width: 80px;
+    height: 80px;
+    padding:0px;
+     margin:0px ;
+    
+}
+.para button {
+    padding: 10px 20px;
+    background-color: #c907a2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.skill h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #40335e;                
+}
+.projets{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.portfolio img{
+width:300px;
+height:200px;
+}
+.content{
+display: grid;
+    grid-template-columns: repeat(4, 1fr);   /* 4 colonnes : 4 puis 3 icônes */
+    gap: 30px;
+}
+.projets{
+    flex:1;
+    display:flex;
+    flex-direction: column;
+}
+
+    
+       
+    
+
+
+    
